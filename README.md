@@ -38,7 +38,8 @@ The through-line: make decisions easier to inspect, challenge, and improve.
 ```text
 $ profile --metrics
 
-[verified] 40+ projects across risk, automation, governance, transformation
+[verified] 40+ projects across risk / governance / transformation
+[verified] automation work in the portfolio
 [verified] monitoring coverage .......... 22% -> 100%
 [verified] average detection time ...... 220 -> 12 days
 [verified] reporting preparation ....... ~60% reduction
@@ -100,9 +101,10 @@ Install and verify small Codex-native workflow ports. `hash-validated` · `appro
 ## ARCHITECTURE
 
 ```text
-signal -> agent -> evidence -> decision -> receipt
-   ^                                  |
-   +------------ human review --------+
+signal -> agent -> evidence
+        -> decision -> receipt
+        ^
+        + human review
 
 BOUNDARIES
 synthetic data labelled
