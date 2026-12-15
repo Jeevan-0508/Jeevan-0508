@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+<title id="title">AGENT//FACTORY</title><desc id="desc">100 roles · 30 typed runtime profiles</desc>
+<rect width="1200" height="230" fill="#080808"/><rect x="18" y="18" width="1164" height="194" fill="none" stroke="#7F1D1D"/>
+<path d="M18 56H1182" stroke="#DC2626"/><text x="42" y="45" font-family="monospace" font-size="14" letter-spacing="3" fill="#888">01 / SPECIALIST COORDINATION</text>
+<text x="42" y="103" font-family="monospace" font-size="33" font-weight="700" letter-spacing="2" fill="#E8E8E8">AGENT//FACTORY</text>
+<text x="42" y="140" font-family="monospace" font-size="15" fill="#DC2626">100 roles · 30 typed runtime profiles</text>
+<text x="42" y="181" font-family="monospace" font-size="13" fill="#888">[roles=&gt;bounds=&gt;workflow]</text><text x="1045" y="190" font-family="monospace" font-size="14" fill="#DC2626">OPEN →</text>
+</svg>
