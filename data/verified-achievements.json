@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-15T00:00:00+01:00",
+  "policy": "Publish only claims with current owner evidence and an explicit boundary.",
+  "claims": [
+    {
+      "id": "amazon-tenure",
+      "claim": "Nearly five years of Amazon experience across European and North American transportation operations.",
+      "status": "verified",
+      "source": "Owner-supplied CVs in the working evidence set",
+      "publishable": true,
+      "boundary": "Professional background; not a claim about current employer affiliation."
+    },
+    {
+      "id": "monitoring-coverage",
+      "claim": "Monitoring coverage expanded from 22% to 100%.",
+      "status": "verified",
+      "source": "Owner-supplied CVs and supporting campaign evidence",
+      "publishable": true,
+      "boundary": "Professional outcome; context and measurement method are not reproduced here."
+    },
+    {
+      "id": "detection-time",
+      "claim": "Average detection time reduced from 220 days to 12 days.",
+      "status": "verified",
+      "source": "Owner-supplied CVs and supporting campaign evidence",
+      "publishable": true,
+      "boundary": "Professional outcome; not a benchmark for portfolio repositories."
+    },
+    {
+      "id": "reporting-effort",
+      "claim": "Approximately 60% reduction in recurring reporting preparation effort.",
+      "status": "verified",
+      "source": "Owner-supplied supply-chain CV",
+      "publishable": true,
+      "boundary": "Professional outcome; approximate and role-specific."
+    },
+    {
+      "id": "project-count",
+      "claim": "40+ projects across risk, automation, governance, and transformation work.",
+      "status": "verified-with-boundary",
+      "source": "Owner-supplied CV set and project evidence manifest",
+      "publishable": true,
+      "boundary": "Portfolio/project count; not a count of public repositories or production systems."
+    },
+    {
+      "id": "innovator-2026",
+      "claim": "Innovator of the Year recognition, 2026.",
+      "status": "unverified",
+      "source": "Not found in inspected source PDFs",
+      "publishable": false,
+      "boundary": "Do not publish until awarding body, exact title, and evidence are supplied."
+    },
+    {
+      "id": "aws-certification",
+      "claim": "AWS Certified Solutions Architect.",
+      "status": "verified",
+      "source": "Owner-supplied CVs",
+      "publishable": true,
+      "boundary": "Certification claim; retain exact certification level and current validity evidence separately."
+    },
+    {
+      "id": "lean-six-sigma",
+      "claim": "Lean Six Sigma Black Belt.",
+      "status": "verified",
+      "source": "Owner-supplied CVs",
+      "publishable": true,
+      "boundary": "Certification claim; issuer and current validity are not shown in the profile."
+    },
+    {
+      "id": "linkedin",
+      "claim": "Public LinkedIn profile URL.",
+      "status": "verified",
+      "source": "Existing profile README and owner-supplied CV",
+      "publishable": true,
+      "boundary": "Public professional contact channel only."
+    }
+  ]
+}\n
