@@ -7,7 +7,7 @@ const required = [
 ];
 for (const heading of required) if (!readme.includes(heading)) throw new Error("Missing heading: "+heading);
 const heroRefs = (readme.match(/assets\/profile-hero[^)"\s]*/g) || []).length;
-if (heroRefs !== 2) throw new Error("Expected one picture with dark/light hero sources; found "+heroRefs);
+if (heroRefs !== 3 || (readme.match(/<picture>/g) || []).length !== 1) throw new Error("Expected one picture with two sources and one fallback; found "+heroRefs);
 for (const forbidden of ["profile-card-dark.svg","profile-card-light.svg","profile-hero.svg","#18243a","#8b5cf6"]) {
   if (readme.includes(forbidden)) throw new Error("Rejected legacy design token: "+forbidden);
 }
