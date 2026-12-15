@@ -21,5 +21,7 @@ jobs:
       - run: node --check scripts/audit-repositories.mjs
       - run: node --check scripts/validate-links.mjs
       - run: node --check scripts/verify-claims.mjs
+      - run: node --check scripts/validate-crimson-profile.mjs
       - run: node scripts/verify-claims.mjs
+      - run: node scripts/validate-crimson-profile.mjs
       - run: node scripts/validate-links.mjs --readme README.md
