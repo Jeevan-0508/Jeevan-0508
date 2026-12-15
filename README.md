@@ -14,7 +14,7 @@
 ## SYSTEM INITIALISATION
 
 ```text
-$ boot --profile=jeevan-siddhabhaktula --mode=inspectable
+$ boot --profile=jeevan --inspectable
 
 [OK] risk intelligence
 [OK] AI governance
@@ -38,12 +38,12 @@ The through-line: make decisions easier to inspect, challenge, and improve.
 ```text
 $ profile --metrics
 
-[verified] 40+ projects across risk / governance / transformation
-[verified] automation work in the portfolio
-[verified] monitoring coverage .......... 22% -> 100%
-[verified] average detection time ...... 220 -> 12 days
-[verified] reporting preparation ....... ~60% reduction
-[hold]    Innovator of Year 2026 ....... evidence source required
+[verified] 40+ projects
+          risk / governance / transformation
+[verified] coverage .......... 22% -> 100%
+[verified] detection ......... 220 -> 12 days
+[verified] reporting ........ ~60% less effort
+[hold]    Innovator 2026 ... evidence required
 ```
 
 Professional outcomes above are separate from the independent repositories below. The profile does not claim that these repositories are employer production systems, certified controls, or proof of compliance.
