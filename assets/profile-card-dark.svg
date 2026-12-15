@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jeevan Siddhabhaktula — evidence-led engineering portfolio</title>
+  <desc id="desc">A dark profile card for agentic AI, AI governance, risk engineering, and digital transformation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#080d18"/><stop offset="1" stop-color="#17223a"/></linearGradient>
+    <linearGradient id="signal" x1="0" x2="1"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+    <style>
+      .name { font: 700 42px system-ui, sans-serif; fill: #f8fafc }
+      .role { font: 500 18px system-ui, sans-serif; fill: #cbd5e1; letter-spacing: 1.2px }
+      .meta { font: 600 13px system-ui, sans-serif; fill: #fbbf24; letter-spacing: 2px }
+      .small { font: 400 14px system-ui, sans-serif; fill: #94a3b8 }
+    </style>
+  </defs>
+  <rect x="12" y="12" width="1176" height="336" rx="24" fill="url(#bg)" stroke="#334155"/>
+  <g opacity=".18" stroke="#94a3b8"><path d="M56 82H1144M56 150H1144M56 218H1144M56 286H1144"/><path d="M320 36V324M620 36V324M920 36V324"/></g>
+  <path d="M760 82h220l-70 68h160l-120 68h140" fill="none" stroke="url(#signal)" stroke-width="3"/>
+  <circle cx="760" cy="82" r="6" fill="#67e8f9"/><circle cx="980" cy="82" r="6" fill="#f59e0b"/><circle cx="910" cy="150" r="6" fill="#67e8f9"/><circle cx="950" cy="218" r="6" fill="#f59e0b"/>
+  <text class="meta" x="72" y="86">EVIDENCE · GOVERNANCE · ENGINEERING</text>
+  <text class="name" x="72" y="150">JEEVAN SIDDHABHAKTULA</text>
+  <text class="role" x="72" y="188">Agentic AI · AI Governance · Risk Engineering · Digital Transformation</text>
+  <text class="small" x="72" y="238">Building intelligent systems with measurable business boundaries.</text>
+  <text class="small" x="72" y="266">Germany / EU focus · evidence before claims · human decisions stay visible</text>
+  <rect x="72" y="296" width="220" height="4" rx="2" fill="url(#signal)"/>
+</svg>
