@@ -1,147 +1,31 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-crimson.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-crimson-light.svg">
-  <img src="assets/profile-hero-crimson.svg" alt="Ghost in the System — Jeevan Siddhabhaktula" width="100%">
-</picture>
+<!-- Cybernetic Spectrum: Vector Prime is the README theme. The interactive six-theme version is spectrum/index.html. -->
 
-<p align="center">
-  <a href="https://jeevan-0508.github.io">PORTFOLIO</a> ·
-  <a href="https://www.linkedin.com/in/jeevan-siddhabhaktula-6927041a2/">LINKEDIN</a> ·
-  <a href="mailto:jeevansiddhabhaktula@gmail.com">EMAIL</a> ·
-  <a href="docs/REPOSITORY_AUDIT.md">EVIDENCE INDEX</a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/header-light.svg"><img src="spectrum/cards/header-dark.svg" alt="Jeevan Siddhabhaktula — Agentic AI, AI Governance and Risk Engineering" width="100%"></picture>
 
-## SYSTEM INITIALISATION
+<p align="center"><a href="spectrum/index.html">CYBERNETIC SPECTRUM — interactive HTML source (download and open in a browser)</a> · <a href="https://jeevan-0508.github.io">PORTFOLIO</a> · <a href="docs/REPOSITORY_AUDIT.md">EVIDENCE INDEX</a></p>
 
-```text
-$ boot --inspectable
+<picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/about-light.svg"><img src="spectrum/cards/about-dark.svg" alt="Career milestones: Amazon 2021–2026, AWS Solutions Architect, Innovator of the Year, independent engineering" width="100%"></picture>
 
-[OK] risk intelligence
-[OK] AI governance
-[OK] agentic systems
-[OK] creative engineering
-[OK] human review visible
-```
+<picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/stack-light.svg"><img src="spectrum/cards/stack-dark.svg" alt="Technology stack: Python, TypeScript, JavaScript, React, Node.js, SQL, AWS, Git, GitHub Actions, HTML, CSS, Three.js, Vite, Power BI, QuickSight" width="100%"></picture>
 
-## IDENTITY
+<picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/impact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/impact-light.svg"><img src="spectrum/cards/impact-dark.svg" alt="Amazon professional impact: 40+ projects, coverage 22 to 100 percent, detection time 220 to 12 days, reporting effort reduced approximately 60 percent" width="100%"></picture>
 
-I build small, inspectable systems for consequential decisions.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/stats-light.svg"><img src="spectrum/cards/stats-dark.svg" alt="GitHub statistics — data unavailable" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/languages-light.svg"><img src="spectrum/cards/languages-dark.svg" alt="GitHub languages — data unavailable" width="49%"></picture></p>
 
-My work sits where **AI governance**, **operational risk**, **fraud intelligence**, and **digital transformation** meet. I am a Germany-based risk and transformation professional with nearly five years across Amazon European and North American transportation operations.
+<picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/streak-light.svg"><img src="spectrum/cards/streak-dark.svg" alt="GitHub contribution streak — data unavailable" width="100%"></picture>
 
-The through-line: make decisions easier to inspect, challenge, and improve.
+## Engineering modules
 
-`GERMANY / EU`  `GOVERNANCE`  `RISK`  `SYSTEMS`
+<p align="center"><a href="https://github.com/Jeevan-0508/agent-factory"><picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/project-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/project-0-light.svg"><img src="spectrum/cards/project-0-dark.svg" alt="Agent Factory — multi-agent workflow orchestration" width="49%"></picture></a> <a href="https://github.com/Jeevan-0508/agent-receipt"><picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/project-1-light.svg"><img src="spectrum/cards/project-1-dark.svg" alt="Agent Receipt — cryptographic agent accountability" width="49%"></picture></a></p>
 
-## SYSTEM PERFORMANCE
+<p align="center"><a href="https://github.com/Jeevan-0508/policy-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/project-2-light.svg"><img src="spectrum/cards/project-2-dark.svg" alt="POLICY AUDIT — regulatory controls and evidence mapping" width="49%"></picture></a> <a href="https://github.com/Jeevan-0508/living-canvas"><picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/project-3-light.svg"><img src="spectrum/cards/project-3-dark.svg" alt="Living Canvas — procedural art and living simulations" width="49%"></picture></a></p>
 
-```text
-$ profile --metrics
+More engineering: [AI Governance Control Room](https://github.com/Jeevan-0508/ai-governance-control-room) · [Risk Swarm](https://github.com/Jeevan-0508/risk-swarm) · [CODEX-FORGE](https://github.com/Jeevan-0508/codex-forge) · [BRIDGE DE](https://github.com/Jeevan-0508/bridge-de) · [Automotive Service Intelligence](https://github.com/Jeevan-0508/automotive-service-intelligence).
 
-[ok] 40+ projects
-     risk / governance
-     transformation
-[ok] coverage 22% -> 100%
-[ok] detection 220 -> 12d
-[ok] reporting ~60% less
-[hold] innovator 2026
-       evidence required
-```
+Germany-based risk and transformation professional with nearly five years across Amazon European and North American transportation operations. AWS Certified Solutions Architect · Lean Six Sigma Black Belt. Open to relevant AI engineering, governance, risk and transformation opportunities.
 
-Professional outcomes above are separate from the independent repositories below. The profile does not claim that these repositories are employer production systems, certified controls, or proof of compliance.
+Professional outcomes are separate from independent projects. The repositories are not employer production systems or proof of regulatory compliance. GitHub metrics are marked unavailable rather than invented. [Full engineering and evidence profile](spectrum/previous-profile.md).
 
-## ENGINEERING SYSTEMS
+<p align="center"><a href="https://github.com/Jeevan-0508"><picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/link-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/link-0-light.svg"><img src="spectrum/cards/link-0-dark.svg" alt="GitHub" width="23%"></picture></a> <a href="https://www.linkedin.com/in/jeevan-siddhabhaktula-6927041a2/"><picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/link-1-light.svg"><img src="spectrum/cards/link-1-dark.svg" alt="LinkedIn" width="23%"></picture></a> <a href="https://jeevan-0508.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/link-2-light.svg"><img src="spectrum/cards/link-2-dark.svg" alt="Portfolio" width="23%"></picture></a> <a href="mailto:jeevansiddhabhaktula@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/link-3-light.svg"><img src="spectrum/cards/link-3-dark.svg" alt="Email" width="23%"></picture></a></p>
 
-### AGENT//FACTORY
-
-<img src="assets/projects-ascii/agent-factory.svg" alt="AGENT FACTORY ASCII system card" width="100%">
-
-[repository](https://github.com/Jeevan-0508/agent-factory) · [live demo](https://jeevan-0508.github.io/agent-factory/)
-
-Discover specialist roles and design bounded workflows. `100 roles` · `30 typed runtime profiles`.
-
-### AGENT//RECEIPT
-
-<img src="assets/projects-ascii/agent-receipt.svg" alt="AGENT RECEIPT ASCII system card" width="100%">
-
-[repository](https://github.com/Jeevan-0508/agent-receipt) · [live demo](https://jeevan-0508.github.io/agent-receipt/)
-
-Separate authorization, execution, outcome, and verification evidence. `simulated scenarios` · `local-first`.
-
-### POLICY//AUDIT
-
-<img src="assets/projects-ascii/policy-audit.svg" alt="POLICY AUDIT ASCII system card" width="100%">
-
-[repository](https://github.com/Jeevan-0508/policy-audit) · [live demo](https://jeevan-0508.github.io/policy-audit/)
-
-Trace governance intent to controls, evidence, contradictions, and gaps. `deterministic` · `no backend`.
-
-### RISK//SWARM
-
-<img src="assets/projects-ascii/risk-swarm.svg" alt="RISK SWARM ASCII system card" width="100%">
-
-[repository](https://github.com/Jeevan-0508/risk-swarm) · [live demo](https://jeevan-0508.github.io/risk-swarm/)
-
-Keep disagreement, provenance, red-team review, and human decisions visible. `deterministic demo` · `optional provider path`.
-
-### AI GOVERNANCE CONTROL ROOM
-
-<img src="assets/projects-ascii/ai-governance-control-room.svg" alt="AI Governance Control Room ASCII system card" width="100%">
-
-[repository](https://github.com/Jeevan-0508/ai-governance-control-room) · [live demo](https://jeevan-0508.github.io/ai-governance-control-room/)
-
-Explore cross-framework coverage, controls, evidence, and exposure. `browser-only` · `no account` · `no telemetry`.
-
-### CODEX//FORGE
-
-<img src="assets/projects-ascii/codex-forge.svg" alt="CODEX FORGE ASCII system card" width="100%">
-
-[repository](https://github.com/Jeevan-0508/codex-forge) · [live demo](https://jeevan-0508.github.io/codex-forge/)
-
-Install and verify small Codex-native workflow ports. `hash-validated` · `approval-gated`.
-
-## ARCHITECTURE
-
-```text
-signal -> agent -> evidence
-        -> decision -> receipt
-        ^
-        + human review
-
-BOUNDARIES
-synthetic data labelled
-static demos not production services
-provider-dependent paths explicit
-coverage views are decision support
-```
-
-Additional operational evidence: [BRIDGE DE](https://github.com/Jeevan-0508/bridge-de) · [automotive service intelligence](https://github.com/Jeevan-0508/automotive-service-intelligence).
-
-## CREATIVE ENGINEERING
-
-### LIVING//CANVAS
-
-<a href="https://jeevan-0508.github.io/living-canvas/">KOI / The Living Pond</a> — a procedural digital museum flagship with WebGL2 water, articulated koi simulation and cinematic ASCII rendering. <a href="https://github.com/Jeevan-0508/living-canvas">Repository</a> · <a href="https://jeevan-0508.github.io/living-canvas/">Live gallery</a>
-
-### BRIDGE DE / LIVING WORLDS
-
-<img src="assets/projects-ascii/bridge-de.svg" alt="BRIDGE DE ASCII system card" width="100%">
-<img src="assets/projects-ascii/living-worlds.svg" alt="Living Worlds ASCII system card" width="100%">
-
-Creative systems live in a separate lane: [Nightfall Zero](https://github.com/Jeevan-0508/nightfall-zero), [HAKAI World](https://github.com/Jeevan-0508/hakai_world), [Scale of Everything](https://github.com/Jeevan-0508/scale-of-everything), and [RuleShift](https://github.com/Jeevan-0508/ruleshift).
-
-## TECHNICAL CAPABILITIES
-
-`TypeScript` · `React` · `Python` · `JavaScript` · `deterministic systems` · `simulations` · `provenance` · `browser-first tools` · `tests` · `GitHub Actions`
-
-AWS Certified Solutions Architect · Lean Six Sigma Black Belt
-
-## CONNECT
-
-Open to relevant opportunities across Germany and the EU:
-
-**Agentic AI Engineering · AI Solutions Architecture · AI Governance · Responsible AI · Technology Risk · GRC · Digital Transformation · Program Management**
-
-[portfolio](https://jeevan-0508.github.io) · [LinkedIn](https://www.linkedin.com/in/jeevan-siddhabhaktula-6927041a2/) · [email](mailto:jeevansiddhabhaktula@gmail.com)
-
-<sub>Evidence-led systems for consequential decisions. The receipt matters.</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="spectrum/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="spectrum/cards/footer-light.svg"><img src="spectrum/cards/footer-dark.svg" alt="Animated Git push illustration — Everything up-to-date" width="100%"></picture>
