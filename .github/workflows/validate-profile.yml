@@ -1,0 +1,25 @@
+name: Validate profile
+
+on:
+  push:
+    branches: [main, "codex/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --check scripts/audit-repositories.mjs
+      - run: node --check scripts/validate-links.mjs
+      - run: node --check scripts/verify-claims.mjs
+      - run: node scripts/verify-claims.mjs
+      - run: node scripts/validate-links.mjs --readme README.md
