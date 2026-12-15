@@ -21,7 +21,7 @@ I’m a Germany-based risk and transformation professional with nearly five year
 
 The through-line is simple: make consequential decisions easier to inspect, challenge, and improve.
 
-\`AI GOVERNANCE\` · \`RISK INTELLIGENCE\` · \`AGENT SYSTEMS\` · \`GERMANY / EU\`
+`AI GOVERNANCE` · `RISK INTELLIGENCE` · `AGENT SYSTEMS` · `GERMANY / EU`
 
 ## Impact, with boundaries
 
@@ -40,12 +40,12 @@ Six systems, one direction: governed automation with visible evidence.
 
 | Project | Problem it explores | Evidence mode | Start here |
 | --- | --- | --- | --- |
-| [AGENT//FACTORY](https://github.com/Jeevan-0508/agent-factory) · [demo](https://jeevan-0508.github.io/agent-factory/) | Discover specialist roles and design bounded workflows | Static catalog; 100 roles, 30 typed runtime profiles | \`npm install\` → \`npm run validate\` |
-| [CODEX//FORGE](https://github.com/Jeevan-0508/codex-forge) · [demo](https://jeevan-0508.github.io/codex-forge/) | Install and verify small Codex-native workflow ports | Local, hash-validated, approval-gated | \`node packages/cli/cli.mjs port install seo-audit --dry-run\` |
-| [AGENT//RECEIPT](https://github.com/Jeevan-0508/agent-receipt) · [demo](https://jeevan-0508.github.io/agent-receipt/) | Separate authorization, execution, outcome, and verification evidence | Experimental local beta; simulated scenarios | \`npm install\` → \`npm run demo\` |
-| [POLICY//AUDIT](https://github.com/Jeevan-0508/policy-audit) · [demo](https://jeevan-0508.github.io/policy-audit/) | Trace governance intent to controls, evidence, contradictions, and gaps | Local, deterministic, no backend | \`bun install\` → \`bun run dev\` |
-| [RISK//SWARM](https://github.com/Jeevan-0508/risk-swarm) · [demo](https://jeevan-0508.github.io/risk-swarm/) | Keep disagreement, provenance, red-team review, and human decisions visible | Deterministic demo; optional provider path | \`bun install\` → \`bun run dev\` |
-| [AI Governance Control Room](https://github.com/Jeevan-0508/ai-governance-control-room) · [demo](https://jeevan-0508.github.io/ai-governance-control-room/) | Explore cross-framework coverage, controls, evidence, and exposure | Browser-only; no account; no telemetry | \`python3 -m http.server 4173\` |
+| [AGENT//FACTORY](https://github.com/Jeevan-0508/agent-factory) · [demo](https://jeevan-0508.github.io/agent-factory/) | Discover specialist roles and design bounded workflows | Static catalog; 100 roles, 30 typed runtime profiles | `npm install` → `npm run validate` |
+| [CODEX//FORGE](https://github.com/Jeevan-0508/codex-forge) · [demo](https://jeevan-0508.github.io/codex-forge/) | Install and verify small Codex-native workflow ports | Local, hash-validated, approval-gated | `node packages/cli/cli.mjs port install seo-audit --dry-run` |
+| [AGENT//RECEIPT](https://github.com/Jeevan-0508/agent-receipt) · [demo](https://jeevan-0508.github.io/agent-receipt/) | Separate authorization, execution, outcome, and verification evidence | Experimental local beta; simulated scenarios | `npm install` → `npm run demo` |
+| [POLICY//AUDIT](https://github.com/Jeevan-0508/policy-audit) · [demo](https://jeevan-0508.github.io/policy-audit/) | Trace governance intent to controls, evidence, contradictions, and gaps | Local, deterministic, no backend | `bun install` → `bun run dev` |
+| [RISK//SWARM](https://github.com/Jeevan-0508/risk-swarm) · [demo](https://jeevan-0508.github.io/risk-swarm/) | Keep disagreement, provenance, red-team review, and human decisions visible | Deterministic demo; optional provider path | `bun install` → `bun run dev` |
+| [AI Governance Control Room](https://github.com/Jeevan-0508/ai-governance-control-room) · [demo](https://jeevan-0508.github.io/ai-governance-control-room/) | Explore cross-framework coverage, controls, evidence, and exposure | Browser-only; no account; no telemetry | `python3 -m http.server 4173` |
 
 ## Choose by problem
 
