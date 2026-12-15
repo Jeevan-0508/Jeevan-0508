@@ -119,6 +119,10 @@ Additional operational evidence: [BRIDGE DE](https://github.com/Jeevan-0508/brid
 
 ## CREATIVE ENGINEERING
 
+### LIVING//CANVAS
+
+<a href="https://jeevan-0508.github.io/living-canvas/">KOI / The Living Pond</a> — a procedural digital museum flagship with WebGL2 water, articulated koi simulation and cinematic ASCII rendering. <a href="https://github.com/Jeevan-0508/living-canvas">Repository</a> · <a href="https://jeevan-0508.github.io/living-canvas/">Live gallery</a>
+
 ### BRIDGE DE / LIVING WORLDS
 
 <img src="assets/projects-ascii/bridge-de.svg" alt="BRIDGE DE ASCII system card" width="100%">
