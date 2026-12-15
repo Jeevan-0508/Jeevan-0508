@@ -1,4 +1,4 @@
-const fs = require("node:fs");
+import fs from "node:fs";
 const readme = fs.readFileSync("README.md", "utf8");
 const required = [
   "## SYSTEM INITIALISATION","## IDENTITY","## SYSTEM PERFORMANCE",
