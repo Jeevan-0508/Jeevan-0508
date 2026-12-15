@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jeevan's engineering ecosystem</title>
+  <desc id="desc">Five layers connect agent intelligence to trust, governance, applications, and infrastructure.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#18243a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <style>
+      .label { font: 700 16px system-ui, sans-serif; fill: #f8fafc; letter-spacing: 1.4px }
+      .body { font: 400 13px system-ui, sans-serif; fill: #cbd5e1 }
+      .node { fill: #111827; stroke: #334155; stroke-width: 1.5 }
+    </style>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <g opacity=".18" stroke="#94a3b8">
+    <path d="M40 70H1160M40 140H1160M40 210H1160M40 280H1160"/>
+    <path d="M180 30V330M420 30V330M660 30V330M900 30V330"/>
+  </g>
+  <path d="M160 285 C290 240 270 120 420 75 S665 110 720 160 S910 240 1040 75" fill="none" stroke="url(#line)" stroke-width="3" opacity=".8"/>
+  <g transform="translate(40 44)">
+    <rect class="node" width="200" height="76" rx="14"/><text class="label" x="18" y="27">INTELLIGENCE</text><text class="body" x="18" y="51">agents · workflows · evaluation</text>
+  </g>
+  <g transform="translate(280 114)">
+    <rect class="node" width="200" height="76" rx="14"/><text class="label" x="18" y="27">TRUST</text><text class="body" x="18" y="51">authorization · provenance</text>
+  </g>
+  <g transform="translate(520 44)">
+    <rect class="node" width="200" height="76" rx="14"/><text class="label" x="18" y="27">GOVERNANCE</text><text class="body" x="18" y="51">controls · evidence · challenge</text>
+  </g>
+  <g transform="translate(760 184)">
+    <rect class="node" width="200" height="76" rx="14"/><text class="label" x="18" y="27">APPLICATIONS</text><text class="body" x="18" y="51">risk · service · transformation</text>
+  </g>
+  <g transform="translate(1000 44)">
+    <rect class="node" width="160" height="76" rx="14"/><text class="label" x="18" y="27">INFRA</text><text class="body" x="18" y="51">tests · CI · delivery</text>
+  </g>
+  <g fill="#f59e0b">
+    <circle cx="240" cy="82" r="5"/><circle cx="480" cy="152" r="5"/><circle cx="720" cy="82" r="5"/><circle cx="960" cy="222" r="5"/><circle cx="1040" cy="82" r="5"/>
+  </g>
+</svg>
