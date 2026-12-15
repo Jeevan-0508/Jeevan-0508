@@ -3,9 +3,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="Jeevan Siddhabhaktula's GitHub profile" src="dark_mode.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=20261215" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=20261215" />
+  <img alt="Jeevan Siddhabhaktula's GitHub profile" src="dark_mode.svg?v=20261215" width="100%" />
 </picture>
 
 <p align="center">
