@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-12-15T00:00:00+01:00",
+  "source": "Direct repository README and metadata review",
+  "projects": [
+    {
+      "name": "agent-factory",
+      "display_name": "AGENT//FACTORY",
+      "repository": "https://github.com/Jeevan-0508/agent-factory",
+      "demo": "https://jeevan-0508.github.io/agent-factory/",
+      "mode": "static catalog; local runtime documented",
+      "verified_capabilities": [
+        "100 catalog roles",
+        "30 typed runtime profiles",
+        "approval-gated local runtime",
+        "security and visual regression coverage documented"
+      ],
+      "run": "npm install && npm run validate",
+      "profile_priority": 1
+    },
+    {
+      "name": "codex-forge",
+      "display_name": "CODEX//FORGE",
+      "repository": "https://github.com/Jeevan-0508/codex-forge",
+      "demo": "https://jeevan-0508.github.io/codex-forge/",
+      "mode": "local hash-validated workflow ports",
+      "verified_capabilities": [
+        "manifest and SHA-256 validation",
+        "approval-gated install and uninstall",
+        "eight published ports documented",
+        "bounded benchmark evidence documented"
+      ],
+      "run": "node packages/cli/cli.mjs port install seo-audit --dry-run",
+      "profile_priority": 2
+    },
+    {
+      "name": "agent-receipt",
+      "display_name": "AGENT//RECEIPT",
+      "repository": "https://github.com/Jeevan-0508/agent-receipt",
+      "demo": "https://jeevan-0508.github.io/agent-receipt/",
+      "mode": "experimental local beta; simulated scenarios",
+      "verified_capabilities": [
+        "authorization and delegation checks",
+        "Ed25519 signing and tamper detection",
+        "offline evidence package",
+        "official MCP SDK round trip documented"
+      ],
+      "run": "npm install && npm run demo",
+      "profile_priority": 3
+    },
+    {
+      "name": "policy-audit",
+      "display_name": "POLICY//AUDIT",
+      "repository": "https://github.com/Jeevan-0508/policy-audit",
+      "demo": "https://jeevan-0508.github.io/policy-audit/",
+      "mode": "local deterministic browser tool",
+      "verified_capabilities": [
+        "policy-to-control traceability",
+        "implementation evidence and gaps",
+        "no-backend boundary documented"
+      ],
+      "run": "bun install && bun run dev",
+      "profile_priority": 4
+    },
+    {
+      "name": "risk-swarm",
+      "display_name": "RISK//SWARM",
+      "repository": "https://github.com/Jeevan-0508/risk-swarm",
+      "demo": "https://jeevan-0508.github.io/risk-swarm/",
+      "mode": "deterministic demo; optional provider path",
+      "verified_capabilities": [
+        "multi-agent investigation view",
+        "disagreement and provenance visibility",
+        "red-team challenge and human decision gate"
+      ],
+      "run": "bun install && bun run dev",
+      "profile_priority": 5
+    },
+    {
+      "name": "ai-governance-control-room",
+      "display_name": "AI Governance Control Room",
+      "repository": "https://github.com/Jeevan-0508/ai-governance-control-room",
+      "demo": "https://jeevan-0508.github.io/ai-governance-control-room/",
+      "mode": "browser-only; no account; no telemetry",
+      "verified_capabilities": [
+        "cross-framework coverage view",
+        "controls, evidence, gaps, and exposure",
+        "static browser deployment documented"
+      ],
+      "run": "python3 -m http.server 4173",
+      "profile_priority": 6
+    }
+  ]
+}\n
