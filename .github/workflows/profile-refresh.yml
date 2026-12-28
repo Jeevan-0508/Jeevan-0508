@@ -17,7 +17,10 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/audit-repositories.mjs --output repository-audit.generated.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - uses: actions/upload-artifact@v4
         with:
           name: profile-evidence-refresh
           path: repository-audit.generated.json
+          if-no-files-found: error
